@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local SQLite database & scraper caches
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+backend/terminal_alpha.db
+scripts/.cache/
+
+# Logs & OS/Editor artifacts
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
